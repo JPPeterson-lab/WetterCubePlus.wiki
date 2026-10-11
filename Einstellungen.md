@@ -1,0 +1,95 @@
+# Einstellungen / Settings
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
+Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`http://wettercubeplus.local`) und direkt am **Menü-Screen** des Displays (Zahnrad-Symbol auf dem Hauptscreen).
+
+### Web-Oberfläche
+
+| Bereich | Einstellung |
+|---|---|
+| **Display** | Helligkeit 10–100 % (Slider, sofort aktiv) |
+| | Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
+| | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
+| **Warnungen** | Regenwarnung ein/aus |
+| | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
+| **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
+| **Biowetter** | DWD-Zone (A–K) |
+| | Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar (Herz/Kreislauf, Atemwege, Rheuma, Migräne, Psyche, Erkältungsrisiko, UV/Licht) |
+| **Ampel-Konfiguration** | Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige der aktuellen Temperatur |
+| **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
+| **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)) |
+
+### Menü-Screen am Display
+
+| Element | Funktion |
+|---|---|
+| Helligkeitsregler | stellt die Helligkeit direkt ein und speichert sie |
+| Schalter Regenwarnung / Pollenwarnung / DWD-Warnungen | schaltet die jeweilige Warnung an oder aus |
+| Hell/Dunkel-Umschalter | wechselt zwischen hellem und dunklem Farbthema |
+| Spiel-Symbol | startet **Bubblebreaker** |
+| Rechner-Symbol | öffnet den **Taschenrechner** |
+| Versionsanzeige | zeigt die installierte Firmware-Version |
+
+### Standardwerte (nach Neuinstallation mit Löschen des Flashs)
+
+| Einstellung | Standard |
+|---|---|
+| Helligkeit | 80 % |
+| Dimm-Timeout | 3 Minuten |
+| Nachtmodus | aus (22:00 bis 06:00, Nacht-Helligkeit 10 %) |
+| Regen- und Pollenwarnung | an |
+| Ampel | Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
+| Biowetter-Zone | A |
+
+Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren, wenn der gesamte Flash gelöscht wird (z. B. „Gerät löschen“ im Web-Installer oder „Erase All Flash“ in der Arduino IDE).
+
+---
+
+## English
+
+Settings can be changed in two places: the **web interface** (`http://wettercubeplus.local`) and directly on the **menu screen** of the display (gear icon on the main screen).
+
+### Web interface
+
+| Area | Setting |
+|---|---|
+| **Display** | Brightness 10–100 % (slider, applied immediately) |
+| | Dim timeout: off / 1 / 3 / 5 / 10 minutes |
+| | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
+| **Warnings** | Rain warning on/off |
+| | Pollen warning on/off, threshold: low / medium / high / very high |
+| **DWD region** | Federal state for weather warnings and radar map |
+| **Biowetter (health weather)** | DWD zone (A–K) |
+| | Weather sensitivity: 4 categories for the health screen (heart/circulation, airways, rheumatism, migraine, mental, cold risk, UV/light) |
+| **Traffic-light configuration** | Temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of the current temperature |
+| **Wi-Fi** | "WLAN ändern" to enter new credentials |
+| **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)) |
+
+### Menu screen on the display
+
+| Element | Function |
+|---|---|
+| Brightness slider | sets and saves the brightness directly |
+| Rain warning / pollen warning / DWD warnings switches | turn the respective warning on or off |
+| Light/dark switch | toggles between the light and dark color theme |
+| Game icon | starts **Bubblebreaker** |
+| Calculator icon | opens the **calculator** |
+| Version label | shows the installed firmware version |
+
+### Defaults (after a fresh install that erased the flash)
+
+| Setting | Default |
+|---|---|
+| Brightness | 80 % |
+| Dim timeout | 3 minutes |
+| Night mode | off (22:00 to 06:00, night brightness 10 %) |
+| Rain and pollen warning | on |
+| Traffic light | green 15–19 °C, yellow 20–24 °C, red 25–99 °C |
+| Biowetter zone | A |
+
+All settings are kept across firmware updates. They are only lost when the entire flash is erased (e.g. "erase device" in the web installer or "Erase All Flash" in the Arduino IDE).

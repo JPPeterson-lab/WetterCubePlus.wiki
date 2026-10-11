@@ -1,0 +1,107 @@
+# Screens und Funktionen / Screens and features
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/01_hauptscreen.jpg" width="230"><br><sub>Hauptscreen / Main screen</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/02_vorhersage.jpg" width="230"><br><sub>Vorhersage / Forecast</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/03_pollen.jpg" width="230"><br><sub>Pollen</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/04_regenradar.jpg" width="230"><br><sub>Regenradar / Rain radar</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/05_sonne_mond.jpg" width="230"><br><sub>Sonne &amp; Mond / Sun &amp; moon</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/06_luftqualitaet.jpg" width="230"><br><sub>Luftqualität / Air quality</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/07_biowetter.jpg" width="230"><br><sub>Biowetter</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/08_gesundheit.jpg" width="230"><br><sub>Gesundheit / Health</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCubePlus/main/screenshots/12_bubblebreaker_spiel.jpg" width="230"><br><sub>Bubblebreaker</sub></td>
+  </tr>
+</table>
+
+---
+
+## Deutsch
+
+### Bildschirme
+
+| # | Screen | Inhalt |
+|---|---|---|
+| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, Top-3-Pollen der nächsten Stunde, Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
+| 2 | **Wettervorhersage** | 4 Zeit-Slots mit Icon, Temperatur und Wind |
+| 3 | **Pollenvorhersage (Stunden)** | Pollenbelastung der nächsten Stunden (Open-Meteo) |
+| 4 | **Pollenvorhersage (Tage)** | 8 Allergene (DWD) für heute, morgen und übermorgen |
+| 5 | **Niederschlagsradar** | Ausschnitt des gewählten Bundeslandes (DWD), mit Standortpunkt und Windpfeil |
+| 6 | **Sonne und Mond** | UV-Index, Sonnenaufgang/-untergang, Tages-Min/-Max |
+| 7 | **Luftqualität** | europäischer AQI als Bogen, PM2.5, PM10, NO₂ und Ozon, farbkodiert nach EU-Grenzwerten |
+| 8–9 | **DWD-Biowetter** | gesundheitliche Wettereinflüsse in 7 Kategorien (Heute, Morgen) |
+| 10 | **Gesundheitsscreen** | Top-4-Pollen, 4 wählbare Biowetter-Kategorien, AQI/Ozon/PM2.5/UV als farbige Punkte |
+| 11 | **Warnscreen** | blinkt bei Regen- oder Pollenwarnung, Antippen zeigt Details |
+| 12 | **DWD-Warnkarte** | Warnmeldungen für den Standort als farbige Karten, nach Warnstufe sortiert |
+| – | **Menü** | Einstellungen am Gerät, Bubblebreaker, Taschenrechner |
+
+Auf dem Hauptscreen blinkt unten in der Mitte ein roter **Warn-Button**, sobald DWD-Warnungen aktiv sind. Antippen öffnet die Warnkarte und bestätigt die Warnung (das beendet auch das Blinken der [WetterAmpel](WetterAmpel)).
+
+### Taschenrechner
+
+Bunter Taschenrechner mit den vier Grundrechenarten, Prozent, Vorzeichen-Wechsel, Komma, Rückschritt und C. Er rechnet wie ein klassischer Taschenrechner: **von links nach rechts** (keine Punkt-vor-Strich-Regel). `200 + 10 %` ergibt `220`, eine Division durch 0 zeigt „Fehler“. Mit dem roten X geht es zurück ins Menü. Der Screen wird erst beim Öffnen angelegt und beim Schließen wieder freigegeben.
+
+### Bubblebreaker
+
+Bunte Bubble-Puzzle: zusammenhängende Farbgruppen antippen und auflösen. Es gibt einen **Undo** für den letzten Zug, die Modi **Normal** und **Laufend** (das Feld füllt sich automatisch nach) und eine **Bestenliste** (Top 5, bleibt nach einem Neustart erhalten).
+
+### Datenquellen
+
+| Quelle | Daten | Intervall |
+|---|---|---|
+| [Open-Meteo](https://open-meteo.com) | Wetter, Pollen (stündlich), Luftqualität | 10 bis 60 Min. |
+| [DWD Opendata](https://opendata.dwd.de) | Pollenflug-Tagesvorhersage, Wetterwarnungen, Biowetter | 15 Min. bis 3 Std. |
+| [DWD WMS](https://maps.dwd.de) | Niederschlagsradar des Bundeslandes | 10 Min. |
+
+Pollen: Hauptscreen-Top-3 und Pollenwarnung nutzen Open-Meteo-Stundenwerte, der 3-Tage-Screen den DWD-Pollenflug-Gefahrenindex. Alle Daten sind kostenlos und brauchen **keinen API-Schlüssel**.
+
+> **Region:** Warnungen, Biowetter, Pollenflug-Vorhersage und Radar kommen vom Deutschen Wetterdienst und funktionieren nur in Deutschland. Eine weltweite Variante mit anderen Anbietern ist denkbar, aber noch nicht geplant.
+
+---
+
+## English
+
+### Screens
+
+| # | Screen | Content |
+|---|---|---|
+| 1 | **Main screen** | current weather, time, date, top-3 pollen for the next hour, update icon (top right, when an update is available) |
+| 2 | **Forecast** | 4 time slots with icon, temperature and wind |
+| 3 | **Pollen forecast (hours)** | pollen load for the next hours (Open-Meteo) |
+| 4 | **Pollen forecast (days)** | 8 allergens (DWD) for today, tomorrow and the day after |
+| 5 | **Rain radar** | section of the chosen federal state (DWD), with location dot and wind arrow |
+| 6 | **Sun and moon** | UV index, sunrise/sunset, daily min/max |
+| 7 | **Air quality** | European AQI as an arc, PM2.5, PM10, NO₂ and ozone, color-coded by EU limits |
+| 8–9 | **DWD Biowetter (health weather)** | health-related weather effects in 7 categories (today, tomorrow) |
+| 10 | **Health screen** | top-4 pollen, 4 selectable Biowetter categories, AQI/ozone/PM2.5/UV as colored dots |
+| 11 | **Warning screen** | flashes on a rain or pollen warning, tap for details |
+| 12 | **DWD warning map** | warnings for your location as colored cards, sorted by level |
+| – | **Menu** | on-device settings, Bubblebreaker, calculator |
+
+On the main screen a red **warning button** blinks at the bottom center as soon as DWD warnings are active. Tapping it opens the warning map and acknowledges the warning (which also stops the blinking of the [WetterAmpel](WetterAmpel)).
+
+### Calculator
+
+A colorful calculator with the four basic operations, percent, sign toggle, decimal comma, backspace and C. It works like a classic pocket calculator: **left to right** (no operator precedence). `200 + 10 %` gives `220`, and a division by 0 shows "Fehler" (error). The red X returns to the menu. The screen is only created when opened and freed again when closed.
+
+### Bubblebreaker
+
+A colorful bubble puzzle: tap connected color groups to clear them. It has an **undo** for the last move, the modes **Normal** and **Laufend** (endless; the board refills automatically) and a **high-score table** (top 5, kept across restarts).
+
+### Data sources
+
+| Source | Data | Interval |
+|---|---|---|
+| [Open-Meteo](https://open-meteo.com) | weather, pollen (hourly), air quality | 10 to 60 min |
+| [DWD Opendata](https://opendata.dwd.de) | daily pollen forecast, weather warnings, Biowetter | 15 min to 3 h |
+| [DWD WMS](https://maps.dwd.de) | rain radar of the federal state | 10 min |
+
+Pollen: the main screen top-3 and the pollen warning use Open-Meteo hourly values, the 3-day screen uses the DWD pollen hazard index. All data is free and needs **no API key**.
+
+> **Region:** warnings, Biowetter, the pollen-flight forecast and radar come from the German Weather Service and only work in Germany. A worldwide variant with other providers is conceivable but not planned yet.
