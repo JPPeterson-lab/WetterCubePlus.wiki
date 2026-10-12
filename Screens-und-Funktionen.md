@@ -28,7 +28,7 @@
 
 | # | Screen | Inhalt |
 |---|---|---|
-| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, Top-3-Pollen der nächsten Stunde, Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
+| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, Top-3-Pollen der nächsten Stunde, Regen-Nowcast oben links („Regen in 25 Min.“), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
 | 2 | **Wettervorhersage** | 4 Zeit-Slots mit Icon, Temperatur und Wind |
 | 3 | **Pollenvorhersage (Stunden)** | Pollenbelastung der nächsten Stunden (Open-Meteo) |
 | 4 | **Pollenvorhersage (Tage)** | 8 Allergene (DWD) für heute, morgen und übermorgen |
@@ -71,7 +71,7 @@ Pollen: Hauptscreen-Top-3 und Pollenwarnung nutzen Open-Meteo-Stundenwerte, der 
 
 | # | Screen | Content |
 |---|---|---|
-| 1 | **Main screen** | current weather, time, date, top-3 pollen for the next hour, update icon (top right, when an update is available) |
+| 1 | **Main screen** | current weather, time, date, top-3 pollen for the next hour, rain nowcast at the top left ("Regen in 25 Min."), update icon (top right, when an update is available) |
 | 2 | **Forecast** | 4 time slots with icon, temperature and wind |
 | 3 | **Pollen forecast (hours)** | pollen load for the next hours (Open-Meteo) |
 | 4 | **Pollen forecast (days)** | 8 allergens (DWD) for today, tomorrow and the day after |
@@ -105,3 +105,11 @@ A colorful bubble puzzle: tap connected color groups to clear them. It has an **
 Pollen: the main screen top-3 and the pollen warning use Open-Meteo hourly values, the 3-day screen uses the DWD pollen hazard index. All data is free and needs **no API key**.
 
 > **Region:** warnings, Biowetter, the pollen-flight forecast and radar come from the German Weather Service and only work in Germany. A worldwide variant with other providers is conceivable but not planned yet.
+
+---
+
+### Regen-Nowcast / Rain nowcast
+
+**Deutsch:** Oben links auf dem Hauptscreen steht, wann es regnet: „Regen in 25 Min.“, „Regen noch 10 Min.“ oder „Es regnet“. Grundlage sind die 15-Minuten-Werte von Open-Meteo für die nächsten 3 Stunden; ab 0,1 mm je 15 Minuten gilt ein Zeitabschnitt als Regen. Ist kein Regen in Sicht, bleibt das Feld leer. Der Text wird jede Minute neu berechnet, die Daten alle 10 Minuten neu geladen. Das Feld funktioniert überall auf der Welt, nicht nur in Deutschland.
+
+**English:** The top left of the main screen shows when it rains: "Regen in 25 Min." (rain in 25 min), "Regen noch 10 Min." (rain for 10 more min) or "Es regnet" (it is raining). It is based on Open-Meteo 15-minute data for the next 3 hours; 0.1 mm per 15 minutes or more counts as rain. If no rain is in sight the field stays empty. The text is recalculated every minute, the data is reloaded every 10 minutes. It works anywhere in the world, not only in Germany.

@@ -17,10 +17,12 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
 | **Warnungen** | Regenwarnung ein/aus |
 | | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
+| **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung und Gesundheitsscreen berücksichtigen nur die gewählten (nicht gewählte zeigen dort „-“) |
 | **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
 | **Biowetter** | DWD-Zone (A–K) |
 | | Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar (Herz/Kreislauf, Atemwege, Rheuma, Migräne, Psyche, Erkältungsrisiko, UV/Licht) |
 | **Ampel-Konfiguration** | Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige der aktuellen Temperatur |
+| **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort); „Wiederherstellen“ spielt eine solche Datei ein und startet das Gerät neu |
 | **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
 | **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)) |
 
@@ -43,10 +45,11 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | Dimm-Timeout | 3 Minuten |
 | Nachtmodus | aus (22:00 bis 06:00, Nacht-Helligkeit 10 %) |
 | Regen- und Pollenwarnung | an |
+| Allergene | alle acht gewählt |
 | Ampel | Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
 
-Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren, wenn der gesamte Flash gelöscht wird (z. B. „Gerät löschen“ im Web-Installer oder „Erase All Flash“ in der Arduino IDE).
+Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren, wenn der gesamte Flash gelöscht wird (z. B. „Gerät löschen“ im Web-Installer oder „Erase All Flash“ in der Arduino IDE). Tipp: Vorher in der Web-Oberfläche **Einstellungen herunterladen**, dann lassen sie sich danach mit **Wiederherstellen** wieder einspielen (nur das WLAN muss neu eingerichtet werden).
 
 ---
 
@@ -63,10 +66,12 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
 | **Warnings** | Rain warning on/off |
 | | Pollen warning on/off, threshold: low / medium / high / very high |
+| **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning and the health screen consider only the selected ones (unselected show "-" there) |
 | **DWD region** | Federal state for weather warnings and radar map |
 | **Biowetter (health weather)** | DWD zone (A–K) |
 | | Weather sensitivity: 4 categories for the health screen (heart/circulation, airways, rheumatism, migraine, mental, cold risk, UV/light) |
 | **Traffic-light configuration** | Temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of the current temperature |
+| **Settings backup** | "Einstellungen herunterladen" saves all settings as a file (without the Wi-Fi password); "Wiederherstellen" restores such a file and restarts the device |
 | **Wi-Fi** | "WLAN ändern" to enter new credentials |
 | **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)) |
 
@@ -89,7 +94,8 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | Dim timeout | 3 minutes |
 | Night mode | off (22:00 to 06:00, night brightness 10 %) |
 | Rain and pollen warning | on |
+| Allergens | all eight selected |
 | Traffic light | green 15–19 °C, yellow 20–24 °C, red 25–99 °C |
 | Biowetter zone | A |
 
-All settings are kept across firmware updates. They are only lost when the entire flash is erased (e.g. "erase device" in the web installer or "Erase All Flash" in the Arduino IDE).
+All settings are kept across firmware updates. They are only lost when the entire flash is erased (e.g. "erase device" in the web installer or "Erase All Flash" in the Arduino IDE). Tip: first use **Einstellungen herunterladen** in the web interface; afterwards **Wiederherstellen** brings them back (only the Wi-Fi has to be set up again).
