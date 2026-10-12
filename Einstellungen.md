@@ -15,8 +15,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | **Display** | Helligkeit 10–100 % (Slider, sofort aktiv) |
 | | Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
 | | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
-| **Warnungen** | Regenwarnung ein/aus |
-| | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
+| **Warnungen** | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
 | **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung und Gesundheitsscreen berücksichtigen nur die gewählten (nicht gewählte zeigen dort „-“) |
 | **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
 | **Biowetter** | DWD-Zone (A–K) |
@@ -31,7 +30,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | Element | Funktion |
 |---|---|
 | Helligkeitsregler | stellt die Helligkeit direkt ein und speichert sie |
-| Schalter Regenwarnung / Pollenwarnung / DWD-Warnungen | schaltet die jeweilige Warnung an oder aus |
+| Schalter Pollenwarnung / DWD-Warnungen | schaltet die jeweilige Warnung an oder aus |
 | Hell/Dunkel-Umschalter | wechselt zwischen hellem und dunklem Farbthema |
 | Spiel-Symbol | startet **Bubblebreaker** |
 | Rechner-Symbol | öffnet den **Taschenrechner** |
@@ -44,7 +43,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | Helligkeit | 80 % |
 | Dimm-Timeout | 3 Minuten |
 | Nachtmodus | aus (22:00 bis 06:00, Nacht-Helligkeit 10 %) |
-| Regen- und Pollenwarnung | an |
+| Pollenwarnung | an |
 | Allergene | alle acht gewählt |
 | Ampel | Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
@@ -64,8 +63,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | **Display** | Brightness 10–100 % (slider, applied immediately) |
 | | Dim timeout: off / 1 / 3 / 5 / 10 minutes |
 | | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
-| **Warnings** | Rain warning on/off |
-| | Pollen warning on/off, threshold: low / medium / high / very high |
+| **Warnings** | Pollen warning on/off, threshold: low / medium / high / very high |
 | **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning and the health screen consider only the selected ones (unselected show "-" there) |
 | **DWD region** | Federal state for weather warnings and radar map |
 | **Biowetter (health weather)** | DWD zone (A–K) |
@@ -80,7 +78,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | Element | Function |
 |---|---|
 | Brightness slider | sets and saves the brightness directly |
-| Rain warning / pollen warning / DWD warnings switches | turn the respective warning on or off |
+| Pollen warning / DWD warnings switches | turn the respective warning on or off |
 | Light/dark switch | toggles between the light and dark color theme |
 | Game icon | starts **Bubblebreaker** |
 | Calculator icon | opens the **calculator** |
@@ -93,7 +91,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | Brightness | 80 % |
 | Dim timeout | 3 minutes |
 | Night mode | off (22:00 to 06:00, night brightness 10 %) |
-| Rain and pollen warning | on |
+| Pollen warning | on |
 | Allergens | all eight selected |
 | Traffic light | green 15–19 °C, yellow 20–24 °C, red 25–99 °C |
 | Biowetter zone | A |

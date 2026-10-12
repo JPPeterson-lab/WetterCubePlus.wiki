@@ -37,7 +37,7 @@
 | 7 | **Luftqualität** | europäischer AQI als Bogen, PM2.5, PM10, NO₂ und Ozon, farbkodiert nach EU-Grenzwerten |
 | 8–9 | **DWD-Biowetter** | gesundheitliche Wettereinflüsse in 7 Kategorien (Heute, Morgen) |
 | 10 | **Gesundheitsscreen** | Top-4-Pollen, 4 wählbare Biowetter-Kategorien, AQI/Ozon/PM2.5/UV als farbige Punkte |
-| 11 | **Warnscreen** | blinkt bei Regen- oder Pollenwarnung, Antippen zeigt Details |
+| 11 | **Warnscreen** | blinkt bei Pollenwarnung, Antippen zeigt Details |
 | 12 | **DWD-Warnkarte** | Warnmeldungen für den Standort als farbige Karten, nach Warnstufe sortiert |
 | – | **Menü** | Einstellungen am Gerät, Bubblebreaker, Taschenrechner |
 
@@ -80,7 +80,7 @@ Pollen: Hauptscreen-Top-3 und Pollenwarnung nutzen Open-Meteo-Stundenwerte, der 
 | 7 | **Air quality** | European AQI as an arc, PM2.5, PM10, NO₂ and ozone, color-coded by EU limits |
 | 8–9 | **DWD Biowetter (health weather)** | health-related weather effects in 7 categories (today, tomorrow) |
 | 10 | **Health screen** | top-4 pollen, 4 selectable Biowetter categories, AQI/ozone/PM2.5/UV as colored dots |
-| 11 | **Warning screen** | flashes on a rain or pollen warning, tap for details |
+| 11 | **Warning screen** | flashes on a pollen warning, tap for details |
 | 12 | **DWD warning map** | warnings for your location as colored cards, sorted by level |
 | – | **Menu** | on-device settings, Bubblebreaker, calculator |
 
@@ -110,6 +110,6 @@ Pollen: the main screen top-3 and the pollen warning use Open-Meteo hourly value
 
 ### Regen-Nowcast / Rain nowcast
 
-**Deutsch:** Oben links auf dem Hauptscreen steht, wann es regnet: „Regen in 25 Min.“, „Regen noch 10 Min.“ oder „Es regnet“. Grundlage sind die 15-Minuten-Werte von Open-Meteo für die nächsten 3 Stunden; ab 0,1 mm je 15 Minuten gilt ein Zeitabschnitt als Regen. Ist kein Regen in Sicht, bleibt das Feld leer. Der Text wird jede Minute neu berechnet, die Daten alle 10 Minuten neu geladen. Das Feld funktioniert überall auf der Welt, nicht nur in Deutschland.
+**Deutsch:** Oben links auf dem Hauptscreen steht in einer blauen Kachel, wann es regnet: „Regen in 25 Min.“, „Regen noch 10 Min.“ oder „Es regnet“. Grundlage sind die 15-Minuten-Werte von Open-Meteo für die nächsten 3 Stunden; ab 0,1 mm je 15 Minuten gilt ein Zeitabschnitt als Regen. Ist kein Regen in Sicht, bleibt das Feld leer. Der Text wird jede Minute neu berechnet, die Daten alle 10 Minuten neu geladen. Das Feld funktioniert überall auf der Welt, nicht nur in Deutschland. Es ersetzt die frühere Regenwarnung (blinkender Vollbild-Screen), die mit Version 1.6.0 entfallen ist.
 
-**English:** The top left of the main screen shows when it rains: "Regen in 25 Min." (rain in 25 min), "Regen noch 10 Min." (rain for 10 more min) or "Es regnet" (it is raining). It is based on Open-Meteo 15-minute data for the next 3 hours; 0.1 mm per 15 minutes or more counts as rain. If no rain is in sight the field stays empty. The text is recalculated every minute, the data is reloaded every 10 minutes. It works anywhere in the world, not only in Germany.
+**English:** The top left of the main screen shows in a blue tile when it rains: "Regen in 25 Min." (rain in 25 min), "Regen noch 10 Min." (rain for 10 more min) or "Es regnet" (it is raining). It is based on Open-Meteo 15-minute data for the next 3 hours; 0.1 mm per 15 minutes or more counts as rain. If no rain is in sight the field stays empty. The text is recalculated every minute, the data is reloaded every 10 minutes. It works anywhere in the world, not only in Germany. It replaces the former rain warning (flashing full screen), which was removed in version 1.6.0.
