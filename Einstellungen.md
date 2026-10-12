@@ -24,7 +24,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | **Ampel-Konfiguration** | Modus (Temperatur / Pollen / Luftqualität) und Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige, was die Ampel gerade auslöst |
 | **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort); „Wiederherstellen“ spielt eine solche Datei ein und startet das Gerät neu |
 | **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
-| **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)) |
+| **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)); „Log ansehen“ öffnet das [Diagnose-Log](Diagnose-und-Fehlersuche) |
 
 ### Menü-Screen am Display
 
@@ -73,7 +73,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | **Traffic-light configuration** | Mode (temperature / pollen / air quality) and temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of what the light currently shows |
 | **Settings backup** | "Einstellungen herunterladen" saves all settings as a file (without the Wi-Fi password); "Wiederherstellen" restores such a file and restarts the device |
 | **Wi-Fi** | "WLAN ändern" to enter new credentials |
-| **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)) |
+| **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)); "Log ansehen" opens the [diagnostic log](Diagnose-und-Fehlersuche) |
 
 ### Menu screen on the display
 

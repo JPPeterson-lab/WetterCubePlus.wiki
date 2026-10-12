@@ -10,7 +10,7 @@
 
 Der Cube führt ein kleines Protokoll im Speicher (die letzten 40 Einträge, nach einem Neustart leer). Es lässt sich im Browser öffnen:
 
-- im Normalbetrieb: **`http://wettercubeplus.local/log`**
+- im Normalbetrieb: **`http://wettercubeplus.local/log`** (oder in der Web-Oberfläche in der Karte „Firmware-Update“ auf **Log ansehen** klicken)
 - im Einrichtungsmodus (Handy am Netz „WetterCubePlus-Setup“): **`http://192.168.4.1/log`**
 
 | Zeile im Kopf | Bedeutung |
@@ -77,7 +77,7 @@ Darunter stehen die Ereignisse, neueste zuerst. Erfolgreiche Abrufe stehen **nic
 
 The cube keeps a small log in memory (the last 40 entries, empty after a restart). Open it in the browser:
 
-- during normal operation: **`http://wettercubeplus.local/log`**
+- during normal operation: **`http://wettercubeplus.local/log`** (or click **Log ansehen** in the "Firmware-Update" card of the web interface)
 - in setup mode (phone on the "WetterCubePlus-Setup" network): **`http://192.168.4.1/log`**
 
 | Header line | Meaning |
