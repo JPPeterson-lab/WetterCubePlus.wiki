@@ -21,7 +21,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
 | **Biowetter** | DWD-Zone (A–K) |
 | | Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar (Herz/Kreislauf, Atemwege, Rheuma, Migräne, Psyche, Erkältungsrisiko, UV/Licht) |
-| **Ampel-Konfiguration** | Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige der aktuellen Temperatur |
+| **Ampel-Konfiguration** | Modus (Temperatur / Pollen / Luftqualität) und Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige, was die Ampel gerade auslöst |
 | **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort); „Wiederherstellen“ spielt eine solche Datei ein und startet das Gerät neu |
 | **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
 | **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)) |
@@ -70,7 +70,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | **DWD region** | Federal state for weather warnings and radar map |
 | **Biowetter (health weather)** | DWD zone (A–K) |
 | | Weather sensitivity: 4 categories for the health screen (heart/circulation, airways, rheumatism, migraine, mental, cold risk, UV/light) |
-| **Traffic-light configuration** | Temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of the current temperature |
+| **Traffic-light configuration** | Mode (temperature / pollen / air quality) and temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of what the light currently shows |
 | **Settings backup** | "Einstellungen herunterladen" saves all settings as a file (without the Wi-Fi password); "Wiederherstellen" restores such a file and restarts the device |
 | **Wi-Fi** | "WLAN ändern" to enter new credentials |
 | **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)) |

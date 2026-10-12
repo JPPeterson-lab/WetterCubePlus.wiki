@@ -20,6 +20,18 @@ Die WetterAmpel ist ein eigenständiges WLAN-Zusatzgerät. Es fragt den WetterCu
 
 Die Bereiche stellst du in der Web-Oberfläche des Cubes unter **Ampel-Konfiguration** ein.
 
+#### Modi
+
+Unter **Ampel-Konfiguration → Was die Ampel anzeigt** wählst du, was die LEDs bedeuten. Die Ampel selbst muss dafür nicht neu geflasht werden.
+
+| Modus | Grün | Gelb | Rot |
+|---|---|---|---|
+| **Temperatur** (Standard) | im grünen Bereich | im gelben Bereich | im roten Bereich |
+| **Pollen (meine Allergene)** | keine bis geringe Belastung | mittlere bis hohe Belastung | starke Belastung |
+| **Luftqualität** | europäischer AQI bis 40 (gut, mittel) | AQI bis 60 (mäßig) | AQI über 60 (schlecht oder schlechter) |
+
+Beim Modus Pollen zählt der schlimmste der unter **Meine Allergene** gewählten Pollen. Die DWD-Warnung lässt die Ampel in jedem Modus blinken. Fehlen die Daten, bleibt die Ampel aus. Die WebUI zeigt neben der Farbe, was sie ausgelöst hat (z. B. „Birke (Stufe 2.5 von 3)“).
+
 ### Bauteile und Verdrahtung
 
 | Komponente | Typ |
@@ -59,6 +71,8 @@ Die LEDs sind als Kette verdrahtet (DIN → DOUT → DIN → …): LED 0 grün (
   "data_age_min": 3,
   "dwd_warning": false,
   "active": "yellow",
+  "mode": "temperature",
+  "detail": "22.4 °C",
   "thresholds": {
     "green":  { "min": 15, "max": 19 },
     "yellow": { "min": 20, "max": 24 },
@@ -67,7 +81,7 @@ Die LEDs sind als Kette verdrahtet (DIN → DOUT → DIN → …): LED 0 grün (
 }
 ```
 
-`data_age_min` zeigt, wie alt der letzte erfolgreiche Wetterabruf ist. `dwd_warning: true` heißt: aktive DWD-Warnung, am Cube noch nicht durch Öffnen der Warnkarte bestätigt.
+`mode` ist `temperature`, `pollen` oder `air`, `detail` beschreibt die aktuelle Anzeige. `data_age_min` zeigt, wie alt der letzte erfolgreiche Wetterabruf ist. `dwd_warning: true` heißt: aktive DWD-Warnung, am Cube noch nicht durch Öffnen der Warnkarte bestätigt.
 
 ---
 
@@ -86,6 +100,18 @@ The WetterAmpel is a standalone Wi-Fi add-on. It queries the WetterCubePlus and 
 | short white flash | request to the cube failed (the last color stays on) |
 
 You set the ranges in the cube's web interface under **Ampel-Konfiguration**.
+
+#### Modes
+
+Under **Ampel-Konfiguration → Was die Ampel anzeigt** you choose what the LEDs mean. The traffic light itself does not need to be reflashed.
+
+| Mode | Green | Yellow | Red |
+|---|---|---|---|
+| **Temperature** (default) | in the green range | in the yellow range | in the red range |
+| **Pollen (my allergens)** | none to low load | medium to high load | strong load |
+| **Air quality** | European AQI up to 40 (good, medium) | AQI up to 60 (moderate) | AQI above 60 (poor or worse) |
+
+In pollen mode the worst of the pollen selected under **Meine Allergene** counts. A DWD warning makes the light blink in every mode. If data is missing, the light stays off. The WebUI shows next to the color what triggered it (e.g. "Birke (Stufe 2.5 von 3)").
 
 ### Parts and wiring
 
@@ -126,6 +152,8 @@ The LEDs are wired as a chain (DIN → DOUT → DIN → …): LED 0 green (botto
   "data_age_min": 3,
   "dwd_warning": false,
   "active": "yellow",
+  "mode": "temperature",
+  "detail": "22.4 °C",
   "thresholds": {
     "green":  { "min": 15, "max": 19 },
     "yellow": { "min": 20, "max": 24 },
@@ -134,4 +162,4 @@ The LEDs are wired as a chain (DIN → DOUT → DIN → …): LED 0 green (botto
 }
 ```
 
-`data_age_min` shows how old the last successful weather fetch is. `dwd_warning: true` means an active DWD warning that has not yet been acknowledged on the cube by opening the warning map.
+`mode` is `temperature`, `pollen` or `air`, `detail` describes the current display. `data_age_min` shows how old the last successful weather fetch is. `dwd_warning: true` means an active DWD warning that has not yet been acknowledged on the cube by opening the warning map.
