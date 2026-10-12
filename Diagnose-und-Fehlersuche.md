@@ -8,7 +8,7 @@
 
 ### Das `/log` lesen
 
-Der Cube führt ein kleines Protokoll im Speicher (die letzten 25 Einträge, nach einem Neustart leer). Es lässt sich im Browser öffnen:
+Der Cube führt ein kleines Protokoll im Speicher (die letzten 40 Einträge, nach einem Neustart leer). Es lässt sich im Browser öffnen:
 
 - im Normalbetrieb: **`http://wettercubeplus.local/log`**
 - im Einrichtungsmodus (Handy am Netz „WetterCubePlus-Setup“): **`http://192.168.4.1/log`**
@@ -21,10 +21,36 @@ Der Cube führt ein kleines Protokoll im Speicher (die letzten 25 Einträge, nac
 | LVGL-Speicher | „Pool im PSRAM“ mit dem freien PSRAM |
 | Letzter Neustart | Strom angeschlossen, Software-Neustart (z. B. nach Update), Absturz, Watchdog oder **Brownout** |
 | WLAN beim Start | Dauer und Signalstärke oder der Fehlergrund |
+| WLAN jetzt | Netzwerk, Signalstärke und IP-Adresse |
+| Standort | Stadt mit Koordinaten (0,0000 heißt: noch nicht gefunden) |
+| Letzter erfolgreicher Abruf | wie lange der letzte erfolgreiche Abruf je Datenquelle her ist (Wetter, DWD-Pollen, Pollen/Luft, DWD-Warnungen, Radar, Biowetter) |
 | Update | installierte und neueste bekannte Version, letzte Prüfung |
 | Letzte /api/ampel-Anfrage | wie lange her die [WetterAmpel](WetterAmpel) sich gemeldet hat (normal höchstens 30 s) |
 
-Darunter stehen die Ereignisse, neueste zuerst (z. B. fehlgeschlagene Wetterabrufe, Rechner geöffnet, neue Version verfügbar).
+Darunter stehen die Ereignisse, neueste zuerst. Erfolgreiche Abrufe stehen **nicht** einzeln im Log (sonst wäre es schnell voll), sondern als Zeitangabe im Kopf; Fehlschläge stehen mit Grund darin:
+
+| Eintrag | Bedeutung |
+|---|---|
+| `[Boot] v1.6.2, Neustart-Grund: …` | Start mit Grund des Neustarts |
+| `[WLAN] verbunden nach 1.6 s, Signal -61 dBm` | WLAN steht |
+| `[WLAN] Versuch … fehlgeschlagen: …` / `Verbindung beim Start fehlgeschlagen, Einrichtungsmodus …` | WLAN nicht erreicht, mit Grund; danach öffnet sich das Portal |
+| `[Start] mDNS: wettercubeplus.local`, `[Start] Web-UI laeuft: http://…/` | Name und Web-Oberfläche sind erreichbar (bei „mDNS konnte nicht gestartet werden“ nur per IP-Adresse) |
+| `[Portal] Einrichtungsmodus offen …` | Einrichtungsportal ist an |
+| `[Geo] Suche 'Berlin'` / `Gefunden: 52.5200, 13.4050` | Stadt wurde gefunden |
+| `[Geo] Fehlgeschlagen für '…': kein Treffer` / `HTTP …` / `JSON-Fehler` | Stadtname nicht gefunden (Umlaute? Tippfehler?) oder keine Verbindung |
+| `[Wetter] HTTP-Fetch fehlgeschlagen: Code 503 (freeHeap=…) …` | Wetterabruf fehlgeschlagen; der Anfang der Server-Antwort steht dahinter. Ein zweiter Versuch folgt nach 3 s, danach nach 60 s |
+| `[Wetter] JSON-Parse fehlgeschlagen: …` | die Antwort ließ sich nicht lesen |
+| `[Pollen] DWD-Abruf fehlgeschlagen: HTTP …` / `DWD JSON-Fehler` / `DWD-Region … nicht gefunden` | DWD-Pollenflug (3-Tage-Werte) |
+| `[Pollen] Open-Meteo-Abruf fehlgeschlagen: HTTP …` / `JSON-Fehler` | Pollen- und Luftqualitätsdaten (Open-Meteo) |
+| `[Warnungen] DWD-Abruf fehlgeschlagen: HTTP …` / `JSON-Fehler` | DWD-Wetterwarnungen |
+| `[Biowetter] DWD-Abruf fehlgeschlagen …` / `Zone … nicht gefunden` | Biowetter |
+| `[Radar] Abruf fehlgeschlagen …` / `PNG-Fehler …` / `zu wenig PSRAM …` | Radarbild konnte nicht geladen oder dekodiert werden |
+| `[Config] gespeichert` / `Standort geaendert: …` | Änderungen über die Web-Oberfläche |
+| `[Sicherung] … Einstellungen wiederhergestellt, Neustart` | Einstellungen aus einer Sicherung eingespielt |
+| `[Update] Pruefung: installiert …, verfuegbar …` / `Pruefung fehlgeschlagen …` | Versionsprüfung, siehe [Updates](Updates-OTA) |
+| `[Update] Neue Version verfuegbar: …` | ein neueres Update steht bereit |
+| `[OTA] Lade …`, `… Bytes geschrieben, Neustart` / `Fehler: …` | Update läuft, ist fertig oder fehlgeschlagen |
+| `[Rechner] geoeffnet, Speicher frei: …` | Taschenrechner geöffnet (Speicherbedarf) |
 
 **Richtwerte (Betrieb):** Heap tiefster Stand deutlich über 100 KB, PSRAM-Spitze etwa 1,4 MB von 8 MB.
 
@@ -49,7 +75,7 @@ Darunter stehen die Ereignisse, neueste zuerst (z. B. fehlgeschlagene Wetterabru
 
 ### Reading `/log`
 
-The cube keeps a small log in memory (the last 25 entries, empty after a restart). Open it in the browser:
+The cube keeps a small log in memory (the last 40 entries, empty after a restart). Open it in the browser:
 
 - during normal operation: **`http://wettercubeplus.local/log`**
 - in setup mode (phone on the "WetterCubePlus-Setup" network): **`http://192.168.4.1/log`**
@@ -62,10 +88,36 @@ The cube keeps a small log in memory (the last 25 entries, empty after a restart
 | LVGL-Speicher | "Pool im PSRAM" with the free PSRAM |
 | Letzter Neustart | power connected, software restart (e.g. after an update), crash, watchdog or **brownout** |
 | WLAN beim Start | duration and signal strength, or the failure reason |
+| WLAN jetzt | network, signal strength and IP address |
+| Standort | city with coordinates (0.0000 means: not found yet) |
+| Letzter erfolgreicher Abruf | how long ago the last successful request per data source was (weather, DWD pollen, pollen/air, DWD warnings, radar, biowetter) |
 | Update | installed and latest known version, last check |
 | Letzte /api/ampel-Anfrage | how long ago the [WetterAmpel](WetterAmpel) last reported (normally 30 s at most) |
 
-Below are the events, newest first (e.g. failed weather fetches, calculator opened, new version available).
+Below are the events, newest first. Successful requests are **not** listed one by one (the log would fill up quickly); they appear as a time in the header instead. Failures are listed with their reason:
+
+| Entry | Meaning |
+|---|---|
+| `[Boot] v1.6.2, Neustart-Grund: …` | start with the restart reason |
+| `[WLAN] verbunden nach 1.6 s, Signal -61 dBm` | Wi-Fi is up |
+| `[WLAN] Versuch … fehlgeschlagen: …` / `Verbindung beim Start fehlgeschlagen, Einrichtungsmodus …` | Wi-Fi not reached, with reason; the portal opens next |
+| `[Start] mDNS: wettercubeplus.local`, `[Start] Web-UI laeuft: http://…/` | name and web interface are reachable (with "mDNS konnte nicht gestartet werden" only via IP address) |
+| `[Portal] Einrichtungsmodus offen …` | the setup portal is on |
+| `[Geo] Suche 'Berlin'` / `Gefunden: 52.5200, 13.4050` | the city was found |
+| `[Geo] Fehlgeschlagen für '…': kein Treffer` / `HTTP …` / `JSON-Fehler` | city name not found (umlauts? typo?) or no connection |
+| `[Wetter] HTTP-Fetch fehlgeschlagen: Code 503 (freeHeap=…) …` | weather request failed; the beginning of the server's answer follows. A second try comes after 3 s, then after 60 s |
+| `[Wetter] JSON-Parse fehlgeschlagen: …` | the response could not be parsed |
+| `[Pollen] DWD-Abruf fehlgeschlagen: HTTP …` / `DWD JSON-Fehler` / `DWD-Region … nicht gefunden` | DWD pollen forecast (3-day values) |
+| `[Pollen] Open-Meteo-Abruf fehlgeschlagen: HTTP …` / `JSON-Fehler` | pollen and air-quality data (Open-Meteo) |
+| `[Warnungen] DWD-Abruf fehlgeschlagen: HTTP …` / `JSON-Fehler` | DWD weather warnings |
+| `[Biowetter] DWD-Abruf fehlgeschlagen …` / `Zone … nicht gefunden` | biowetter |
+| `[Radar] Abruf fehlgeschlagen …` / `PNG-Fehler …` / `zu wenig PSRAM …` | the radar image could not be loaded or decoded |
+| `[Config] gespeichert` / `Standort geaendert: …` | changes made through the web interface |
+| `[Sicherung] … Einstellungen wiederhergestellt, Neustart` | settings restored from a backup |
+| `[Update] Pruefung: installiert …, verfuegbar …` / `Pruefung fehlgeschlagen …` | version check, see [Updates](Updates-OTA) |
+| `[Update] Neue Version verfuegbar: …` | a newer update is available |
+| `[OTA] Lade …`, `… Bytes geschrieben, Neustart` / `Fehler: …` | update running, finished or failed |
+| `[Rechner] geoeffnet, Speicher frei: …` | calculator opened (memory needed) |
 
 **Typical values (operation):** lowest heap level well above 100 KB, PSRAM peak about 1.4 MB of 8 MB.
 
