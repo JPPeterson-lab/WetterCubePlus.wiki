@@ -17,7 +17,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
 | **Warnungen** | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
 | **Hinweise** | Regen-, Frost- und UV-Hinweis der Kachel auf dem Hauptscreen je ein/aus (Standard: alle an) |
-| **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung und Gesundheitsscreen berücksichtigen nur die gewählten (nicht gewählte zeigen dort „-“) |
+| **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung, Gesundheitsscreen und die zwei Pollen auf dem Hauptscreen berücksichtigen nur die gewählten (nicht gewählte zeigen auf dem Gesundheitsscreen „-“) |
 | **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
 | **Biowetter** | DWD-Zone (A–K) |
 | | Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar (Herz/Kreislauf, Atemwege, Rheuma, Migräne, Psyche, Erkältungsrisiko, UV/Licht) |
@@ -66,7 +66,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
 | **Warnings** | Pollen warning on/off, threshold: low / medium / high / very high |
 | **Hints** | Rain, frost and UV hint of the tile on the main screen, each on/off (default: all on) |
-| **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning and the health screen consider only the selected ones (unselected show "-" there) |
+| **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning, the health screen and the two pollen on the main screen consider only the selected ones (unselected show "-" on the health screen) |
 | **DWD region** | Federal state for weather warnings and radar map |
 | **Biowetter (health weather)** | DWD zone (A–K) |
 | | Weather sensitivity: 4 categories for the health screen (heart/circulation, airways, rheumatism, migraine, mental, cold risk, UV/light) |
