@@ -78,7 +78,7 @@ Die Geräte holen `version.json` über `raw.githubusercontent.com` und die Firmw
 
 ### Lizenz und Credits
 
-Lizenz **CC BY-NC 4.0** (siehe `LICENSE`); die Wetter-Icons stammen von [Dovora](https://www.dovora.com/resources/weather-icons/) (CC BY-SA 4.0), die Bedienelemente-Icons (Home, Zahnrad, Pfeile, Plus, Rechner, Spiel) von [Icons8 Flat Color Icons](https://github.com/icons8/flat-color-icons) (MIT oder Good Boy License); Details in `CREDITS.md`.
+Lizenz **CC BY-NC 4.0** (siehe `LICENSE`); die Wetter-Icons stammen von [Meteocons](https://github.com/basmilius/weather-icons) (MIT, seit Version 1.6.5; früher Dovora), die Schrift ist Montserrat (SIL OFL 1.1), die Bedienelemente-Icons (Home, Zahnrad, Pfeile, Plus, Rechner, Spiel) von [Icons8 Flat Color Icons](https://github.com/icons8/flat-color-icons) (MIT oder Good Boy License); Details in `CREDITS.md`.
 
 ---
 
@@ -156,4 +156,4 @@ Devices fetch `version.json` via `raw.githubusercontent.com` and the firmware fr
 
 ### License and credits
 
-License **CC BY-NC 4.0** (see `LICENSE`); the weather icons are from [Dovora](https://www.dovora.com/resources/weather-icons/) (CC BY-SA 4.0), the UI control icons (home, gear, arrows, plus, calculator, game) from [Icons8 Flat Color Icons](https://github.com/icons8/flat-color-icons) (MIT or Good Boy License); details in `CREDITS.md`.
+License **CC BY-NC 4.0** (see `LICENSE`); the weather icons are from [Meteocons](https://github.com/basmilius/weather-icons) (MIT, since version 1.6.5; formerly Dovora), the font is Montserrat (SIL OFL 1.1), the UI control icons (home, gear, arrows, plus, calculator, game) from [Icons8 Flat Color Icons](https://github.com/icons8/flat-color-icons) (MIT or Good Boy License); details in `CREDITS.md`.
