@@ -16,6 +16,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 | | Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
 | | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
 | **Warnungen** | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
+| **Hauptscreen** | „Rechtes Feld“: zeigt Pollen (deine Allergene) oder Biowetter (deine vier Kategorien); die zwei stärksten Werte werden gezeigt |
 | **Hinweise** | Regen-, Frost- und UV-Hinweis der Kachel auf dem Hauptscreen je ein/aus (Standard: alle an) |
 | **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung, Gesundheitsscreen und die zwei Pollen auf dem Hauptscreen berücksichtigen nur die gewählten (nicht gewählte zeigen auf dem Gesundheitsscreen „-“) |
 | **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
@@ -32,6 +33,7 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 |---|---|
 | Helligkeitsregler | stellt die Helligkeit direkt ein und speichert sie |
 | Schalter Pollenwarnung / DWD-Warnungen | schaltet die jeweilige Warnung an oder aus |
+| Schalter „Bio statt Pollen“ | rechtes Feld des Hauptscreens: Biowetter statt Pollen anzeigen |
 | Hell/Dunkel-Umschalter | wechselt zwischen hellem und dunklem Farbthema |
 | Spiel-Symbol | startet **Bubblebreaker** |
 | Rechner-Symbol | öffnet den **Taschenrechner** |
@@ -65,6 +67,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 | | Dim timeout: off / 1 / 3 / 5 / 10 minutes |
 | | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
 | **Warnings** | Pollen warning on/off, threshold: low / medium / high / very high |
+| **Main screen** | "Rechtes Feld" (right-hand field): shows pollen (your allergens) or biowetter (your four categories); the two strongest values are shown |
 | **Hints** | Rain, frost and UV hint of the tile on the main screen, each on/off (default: all on) |
 | **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning, the health screen and the two pollen on the main screen consider only the selected ones (unselected show "-" on the health screen) |
 | **DWD region** | Federal state for weather warnings and radar map |
@@ -81,6 +84,7 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 |---|---|
 | Brightness slider | sets and saves the brightness directly |
 | Pollen warning / DWD warnings switches | turn the respective warning on or off |
+| "Bio statt Pollen" switch | right-hand field of the main screen: show biowetter instead of pollen |
 | Light/dark switch | toggles between the light and dark color theme |
 | Game icon | starts **Bubblebreaker** |
 | Calculator icon | opens the **calculator** |

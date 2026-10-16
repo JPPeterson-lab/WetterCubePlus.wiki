@@ -28,7 +28,7 @@
 
 | # | Screen | Inhalt |
 |---|---|---|
-| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, Top-3-Pollen der nächsten Stunde, Hinweis-Kachel oben links (Regen, Frost, UV), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
+| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, die zwei stärksten Pollen der nächsten Stunde oder (umschaltbar) die zwei stärksten Biowetter-Werte, Hinweis-Kachel oben links (Regen, Frost, UV), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
 | 2 | **Wettervorhersage** | 4 Zeit-Slots mit Icon, Temperatur und Wind |
 | 3 | **Pollenvorhersage (Stunden)** | Pollenbelastung der nächsten Stunden (Open-Meteo) |
 | 4 | **Pollenvorhersage (Tage)** | 8 Allergene (DWD) für heute, morgen und übermorgen |
@@ -71,7 +71,7 @@ Pollen: Hauptscreen-Top-3 und Pollenwarnung nutzen Open-Meteo-Stundenwerte, der 
 
 | # | Screen | Content |
 |---|---|---|
-| 1 | **Main screen** | current weather, time, date, top-3 pollen for the next hour, hint tile at the top left (rain, frost, UV), update icon (top right, when an update is available) |
+| 1 | **Main screen** | current weather, time, date, the two strongest pollen for the next hour or (switchable) the two strongest biowetter values, hint tile at the top left (rain, frost, UV), update icon (top right, when an update is available) |
 | 2 | **Forecast** | 4 time slots with icon, temperature and wind |
 | 3 | **Pollen forecast (hours)** | pollen load for the next hours (Open-Meteo) |
 | 4 | **Pollen forecast (days)** | 8 allergens (DWD) for today, tomorrow and the day after |
