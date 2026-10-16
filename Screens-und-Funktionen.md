@@ -30,6 +30,7 @@
 |---|---|---|
 | 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, die zwei stärksten Pollen der nächsten Stunde oder (umschaltbar) die zwei stärksten Biowetter-Werte, Hinweis-Kachel oben links (Regen, Frost, UV), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
 | 2 | **Wettervorhersage** | 4 Zeit-Slots mit Icon, Temperatur und Wind |
+| 2a | **Temperaturverlauf** | Temperatur der nächsten 24 Stunden als Liniendiagramm (Beschriftung alle 4 Stunden, Min/Max), darunter optional Regenbalken (mm je Stunde) |
 | 3 | **Pollenvorhersage (Stunden)** | Pollenbelastung der nächsten Stunden (Open-Meteo) |
 | 4 | **Pollenvorhersage (Tage)** | 8 Allergene (DWD) für heute, morgen und übermorgen |
 | 5 | **Niederschlagsradar** | Ausschnitt des gewählten Bundeslandes (DWD), mit Standortpunkt und Windpfeil |
@@ -73,6 +74,7 @@ Pollen: Hauptscreen-Top-3 und Pollenwarnung nutzen Open-Meteo-Stundenwerte, der 
 |---|---|---|
 | 1 | **Main screen** | current weather, time, date, the two strongest pollen for the next hour or (switchable) the two strongest biowetter values, hint tile at the top left (rain, frost, UV), update icon (top right, when an update is available) |
 | 2 | **Forecast** | 4 time slots with icon, temperature and wind |
+| 2a | **Temperature chart** | Temperature of the next 24 hours as a line chart (labels every 4 hours, min/max), optionally with rain bars (mm per hour) below |
 | 3 | **Pollen forecast (hours)** | pollen load for the next hours (Open-Meteo) |
 | 4 | **Pollen forecast (days)** | 8 allergens (DWD) for today, tomorrow and the day after |
 | 5 | **Rain radar** | section of the chosen federal state (DWD), with location dot and wind arrow |
