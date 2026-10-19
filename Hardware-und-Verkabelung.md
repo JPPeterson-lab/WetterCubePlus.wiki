@@ -6,6 +6,8 @@
 
 ## Deutsch
 
+**Hinweis zum Aufbau:** Der WetterCubePlus richtet sich an Leute mit etwas Elektronik-Kenntnis: Beim Aufbau müssen Kabel gecrimpt und Bauteile gelötet werden. Wer das nicht möchte, ist mit dem [WetterCube Fusion](https://github.com/JPPeterson-lab/WetterCube-Fusion) besser bedient. Bei den neueren Geräten (Fusion und Next) setze ich deshalb auf komplette Boards mit integriertem Display: Der Bau ist so auch für Leute einfach, die sich mit dem Verkabeln von ESP32 und Co. nicht auskennen.
+
 ### Bauteile
 
 | Komponente | Typ |
@@ -65,6 +67,8 @@ Die Verkabelung steht auch im Repository: [`WIRING.md`](https://github.com/JPPet
 ---
 
 ## English
+
+**Note on assembly:** The WetterCubePlus is aimed at people with some knowledge of electronics: during assembly, cables have to be crimped and parts soldered. If you do not want that, the [WetterCube Fusion](https://github.com/JPPeterson-lab/WetterCube-Fusion) is the better choice. That is why, for the newer devices (Fusion and Next), I rely on complete boards with an integrated display: building is easy even for people who know nothing about wiring up an ESP32 and the like.
 
 ### Parts
 
