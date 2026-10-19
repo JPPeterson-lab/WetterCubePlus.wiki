@@ -10,22 +10,22 @@ Einstellungen lassen sich an zwei Stellen ändern: in der **Web-Oberfläche** (`
 
 ### Web-Oberfläche
 
-| Bereich | Einstellung |
-|---|---|
-| **Display** | Helligkeit 10–100 % (Slider, sofort aktiv) |
-| | Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
-| | Nachtmodus: Von/Bis (15-Minuten-Schritte) mit eigener Nacht-Helligkeit 0–50 % |
-| **Warnungen** | Pollenwarnung ein/aus, Schwellwert: Gering / Mittel / Hoch / Sehr hoch |
-| **Hauptscreen** | „Rechtes Feld“: zeigt Pollen (deine Allergene) oder Biowetter (deine vier Kategorien); die zwei stärksten Werte werden gezeigt. „Regenbalken im Temperaturverlauf“ ein/aus |
-| **Hinweise** | Regen-, Frost- und UV-Hinweis der Kachel auf dem Hauptscreen je ein/aus (Standard: alle an) |
-| **Meine Allergene** | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung, Gesundheitsscreen und die zwei Pollen auf dem Hauptscreen berücksichtigen nur die gewählten (nicht gewählte zeigen auf dem Gesundheitsscreen „-“) |
-| **DWD-Region** | Bundesland für Wetterwarnungen und Radarkarte |
-| **Biowetter** | DWD-Zone (A–K) |
-| | Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar (Herz/Kreislauf, Atemwege, Rheuma, Migräne, Psyche, Erkältungsrisiko, UV/Licht) |
-| **Ampel-Konfiguration** | Modus (Temperatur / Pollen / Luftqualität) und Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige, was die Ampel gerade auslöst |
-| **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort); „Wiederherstellen“ spielt eine solche Datei ein und startet das Gerät neu |
-| **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
-| **Firmware** | Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)); „Log ansehen“ öffnet das [Diagnose-Log](Diagnose-und-Fehlersuche) |
+Die Web-Oberfläche hat vier **Reiter**. Der gewählte Reiter bleibt beim Neuladen erhalten und lässt sich per Link öffnen (z. B. `http://wettercubeplus.local/#system`). Oben rechts wechselst du zwischen **hellem und dunklem Design** (ohne Wahl gilt die Einstellung deines Browsers). Auf den Reitern *Anzeige* und *Wetter & Daten* bleibt **„Einstellungen speichern“** unten sichtbar, ein Hinweis zeigt ungespeicherte Änderungen.
+
+| Reiter | Karte | Einstellung |
+|---|---|---|
+| **Anzeige** | Display | Helligkeit 10–100 % (Slider), Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
+| | Nachtmodus | Schalter, Von/Bis (15-Minuten-Schritte), eigene Nacht-Helligkeit 0–50 % |
+| | Hauptscreen | „Rechtes Feld“: zeigt Pollen (deine Allergene) oder Biowetter (deine vier Kategorien), die zwei stärksten Werte. „Regenbalken im Temperaturverlauf“ ein/aus |
+| | Hinweis-Kachel | Regen-, Frost- und UV-Hinweis je ein/aus (Standard: alle an) |
+| **Wetter & Daten** | Standort & Region | Stadt (ohne Umlaute) und DWD-Pollenregion (Bundesland für Warnungen und Radarkarte) |
+| | Warnungen | Pollenwarnung ein/aus, DWD-Wetterwarnungen ein/aus, Pollen-Warnschwelle: Gering / Mittel / Hoch / Stark |
+| | Meine Allergene | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung, Gesundheitsscreen und die zwei Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
+| | Biowetter | DWD-Zone (A–K); Wetterfühligkeit: 4 Kategorien für den Gesundheitsscreen frei wählbar |
+| **Ampel** | Ampel-Konfiguration |Modus (Temperatur / Pollen / Luftqualität) und Temperaturbereiche für Grün/Gelb/Rot der [WetterAmpel](WetterAmpel), mit Live-Anzeige, was die Ampel gerade auslöst ||
+| **System** | Firmware-Update |Auf Updates prüfen, Version anzeigen und installieren (siehe [Updates](Updates-OTA)); „Log ansehen“ öffnet das [Diagnose-Log](Diagnose-und-Fehlersuche) ||
+| | Einstellungen sichern |„Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort); „Wiederherstellen“ spielt eine solche Datei ein und startet das Gerät neu ||
+| | WLAN | „WLAN ändern“ für neue Zugangsdaten |
 
 ### Menü-Screen am Display
 
@@ -61,22 +61,22 @@ Settings can be changed in two places: the **web interface** (`http://wettercube
 
 ### Web interface
 
-| Area | Setting |
-|---|---|
-| **Display** | Brightness 10–100 % (slider, applied immediately) |
-| | Dim timeout: off / 1 / 3 / 5 / 10 minutes |
-| | Night mode: from/to (15-minute steps) with its own night brightness 0–50 % |
-| **Warnings** | Pollen warning on/off, threshold: low / medium / high / very high |
-| **Main screen** | "Rechtes Feld" (right-hand field): shows pollen (your allergens) or biowetter (your four categories); the two strongest values are shown. "Regenbalken im Temperaturverlauf" (rain bars in the temperature chart) on/off |
-| **Hints** | Rain, frost and UV hint of the tile on the main screen, each on/off (default: all on) |
-| **My allergens** | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning, the health screen and the two pollen on the main screen consider only the selected ones (unselected show "-" on the health screen) |
-| **DWD region** | Federal state for weather warnings and radar map |
-| **Biowetter (health weather)** | DWD zone (A–K) |
-| | Weather sensitivity: 4 categories for the health screen (heart/circulation, airways, rheumatism, migraine, mental, cold risk, UV/light) |
-| **Traffic-light configuration** | Mode (temperature / pollen / air quality) and temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of what the light currently shows |
-| **Settings backup** | "Einstellungen herunterladen" saves all settings as a file (without the Wi-Fi password); "Wiederherstellen" restores such a file and restarts the device |
-| **Wi-Fi** | "WLAN ändern" to enter new credentials |
-| **Firmware** | Check for updates, show version and install (see [Updates](Updates-OTA)); "Log ansehen" opens the [diagnostic log](Diagnose-und-Fehlersuche) |
+The web interface has four **tabs**. The chosen tab stays when you reload and can be opened by link (e.g. `http://wettercubeplus.local/#system`). At the top right you switch between the **light and dark design** (without a choice your browser setting applies). On the *Anzeige* and *Wetter & Daten* tabs **"Einstellungen speichern"** (save settings) stays visible at the bottom, and a note shows unsaved changes.
+
+| Tab | Card | Setting |
+|---|---|---|
+| **Anzeige** (display) | Display | Brightness 10–100 % (slider), dim timeout: off / 1 / 3 / 5 / 10 minutes |
+| | Night mode | Switch, from/to (15-minute steps), own night brightness 0–50 % |
+| | Main screen | "Rechtes Feld" (right-hand field): shows pollen (your allergens) or biowetter (your four categories), the two strongest values. "Regenbalken im Temperaturverlauf" (rain bars in the temperature chart) on/off |
+| | Hint tile | Rain, frost and UV hint each on/off (default: all on) |
+| **Wetter & Daten** (weather & data) | Location & region | City (without umlauts) and DWD pollen region (federal state for warnings and radar map) |
+| | Warnings | Pollen warning on/off, DWD weather warnings on/off, pollen warning threshold: low / medium / high / strong |
+| | My allergens | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning, the health screen and the two pollen on the main screen consider only the selected ones |
+| | Biowetter | DWD zone (A–K); weather sensitivity: 4 categories for the health screen |
+| **Ampel** (traffic light) | Traffic-light configuration |Mode (temperature / pollen / air quality) and temperature ranges for green/yellow/red of the [WetterAmpel](WetterAmpel), with live display of what the light currently shows ||
+| **System** | Firmware update |Check for updates, show version and install (see [Updates](Updates-OTA)); "Log ansehen" opens the [diagnostic log](Diagnose-und-Fehlersuche) ||
+| | Settings backup |"Einstellungen herunterladen" saves all settings as a file (without the Wi-Fi password); "Wiederherstellen" restores such a file and restarts the device ||
+| | Wi-Fi | "WLAN ändern" to enter new credentials |
 
 ### Menu screen on the display
 
