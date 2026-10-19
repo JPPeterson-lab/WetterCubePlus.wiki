@@ -20,6 +20,36 @@
   </tr>
 </table>
 
+### Bildschirmfotos vom Gerät / Screenshots from the device (v1.8.1)
+
+Direkt vom Gerät aufgenommen (480×320, pixelgenau). / Taken straight from the device (480×320, pixel-exact).
+
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-hauptscreen.png" width="230"><br><sub>Hauptscreen / Main screen</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-vorhersage.png" width="230"><br><sub>Vorhersage / Forecast</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-temperaturverlauf.png" width="230"><br><sub>Temperaturverlauf / Temperature history</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-pollen.png" width="230"><br><sub>Pollen (Tage / days)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-pollen-stuendlich.png" width="230"><br><sub>Pollen (stündlich / hourly)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-warnkarte.png" width="230"><br><sub>Regenradar / Rain radar</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-warnkarte-2.png" width="230"><br><sub>Wetterwarnungen / Weather warnings</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-sonne-mond.png" width="230"><br><sub>Sonne &amp; Mond / Sun &amp; moon</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-luftqualitaet.png" width="230"><br><sub>Luftqualität / Air quality</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-biowetter.png" width="230"><br><sub>Biowetter (heute) / Bio-weather (today)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-biowetter-2.png" width="230"><br><sub>Biowetter (morgen) / Bio-weather (tomorrow)</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-gesundheit.png" width="230"><br><sub>Gesundheit / Health</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/wiki/JPPeterson-lab/WetterCubePlus/images/plus-menue.png" width="230"><br><sub>Menü / Menu</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## Deutsch
