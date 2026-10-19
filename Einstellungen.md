@@ -17,7 +17,7 @@ Die Web-Oberfläche hat vier **Reiter**. Der gewählte Reiter bleibt beim Neulad
 | **Anzeige** | Display | Helligkeit 10–100 % (Slider), Dimm-Timeout: Aus / 1 / 3 / 5 / 10 Minuten |
 | | Nachtmodus | Schalter, Von/Bis (15-Minuten-Schritte), eigene Nacht-Helligkeit 0–50 % |
 | | Hauptscreen | „Rechtes Feld“: zeigt Pollen (deine Allergene) oder Biowetter (deine vier Kategorien), die zwei stärksten Werte. „Regenbalken im Temperaturverlauf“ ein/aus |
-| | Hinweis-Kachel | Regen-, Frost- und UV-Hinweis je ein/aus (Standard: alle an) |
+| | Hinweis-Kachel | Regen-, Sturm-, Frost- und UV-Hinweis je ein/aus (Standard: alle an) |
 | **Wetter & Daten** | Standort & Region | Stadt (ohne Umlaute) und DWD-Pollenregion (Bundesland für Warnungen und Radarkarte) |
 | | Warnungen | Pollenwarnung ein/aus, DWD-Wetterwarnungen ein/aus, Pollen-Warnschwelle: Gering / Mittel / Hoch / Stark |
 | | Meine Allergene | Schalter für Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia: Pollenwarnung, Gesundheitsscreen und die zwei Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
@@ -68,7 +68,7 @@ The web interface has four **tabs**. The chosen tab stays when you reload and ca
 | **Anzeige** (display) | Display | Brightness 10–100 % (slider), dim timeout: off / 1 / 3 / 5 / 10 minutes |
 | | Night mode | Switch, from/to (15-minute steps), own night brightness 0–50 % |
 | | Main screen | "Rechtes Feld" (right-hand field): shows pollen (your allergens) or biowetter (your four categories), the two strongest values. "Regenbalken im Temperaturverlauf" (rain bars in the temperature chart) on/off |
-| | Hint tile | Rain, frost and UV hint each on/off (default: all on) |
+| | Hint tile | Rain, storm, frost and UV hint each on/off (default: all on) |
 | **Wetter & Daten** (weather & data) | Location & region | City (without umlauts) and DWD pollen region (federal state for warnings and radar map) |
 | | Warnings | Pollen warning on/off, DWD weather warnings on/off, pollen warning threshold: low / medium / high / strong |
 | | My allergens | Switches for hazel, alder, ash, birch, grass, rye, mugwort, ragweed: the pollen warning, the health screen and the two pollen on the main screen consider only the selected ones |

@@ -58,7 +58,7 @@ Direkt vom Gerät aufgenommen (480×320, pixelgenau). / Taken straight from the 
 
 | # | Screen | Inhalt |
 |---|---|---|
-| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, die zwei stärksten Pollen der nächsten Stunde oder (umschaltbar) die zwei stärksten Biowetter-Werte, Hinweis-Kachel oben links (Regen, Frost, UV), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
+| 1 | **Hauptscreen** | aktuelles Wetter, Uhrzeit, Datum, die zwei stärksten Pollen der nächsten Stunde oder (umschaltbar) die zwei stärksten Biowetter-Werte, Hinweis-Kachel oben links (Regen, Sturm, Frost, UV), Update-Symbol (oben rechts, wenn ein Update bereitsteht) |
 | 2 | **Wettervorhersage** | 4 Zeit-Slots mit Icon, Temperatur und Wind |
 | 2a | **Temperaturverlauf** | Temperatur der nächsten 24 Stunden als Liniendiagramm (Beschriftung alle 4 Stunden, Min/Max), darunter optional Regenbalken (mm je Stunde) |
 | 3 | **Pollenvorhersage (Stunden)** | Pollenbelastung der nächsten Stunden (Open-Meteo) |
@@ -140,18 +140,19 @@ Pollen: the main screen top-3 and the pollen warning use Open-Meteo hourly value
 
 ---
 
-### Hinweis-Kachel (Regen, Frost, UV) / Hint tile (rain, frost, UV)
+### Hinweis-Kachel (Regen, Sturm, Frost, UV) / Hint tile (rain, frost, UV)
 
-**Deutsch:** Oben links auf dem Hauptscreen sitzt eine farbige Kachel mit bis zu drei Hinweisen:
+**Deutsch:** Oben links auf dem Hauptscreen sitzt eine farbige Kachel mit bis zu vier Hinweisen:
 
 | Hinweis | Farbe | Beispiel | Auslöser |
 |---|---|---|---|
 | Regen | blau | „Regen in 25 Min.“, „Regen noch 10 Min.“, „Es regnet“ | mindestens 0,1 mm je 15 Minuten in den nächsten 3 Stunden (Open-Meteo, weltweit) |
+| Sturm | violett | „Sturmboeen ab 17:00, 78 km/h“ | Böen ab 62 km/h (Beaufort 8) in den nächsten 6 Stunden |
 | Frost | petrol | „Frost ab 03:00, -2 °C“ | 0 °C oder darunter in den nächsten 12 Stunden |
 | UV | orange-braun | „UV hoch (7), Sonnenschutz“ | UV-Index 6 oder höher jetzt oder in den nächsten 3 Stunden |
 
-**Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Regen, Frost, UV); jedes Antippen bestätigt den gezeigten und zeigt den nächsten. Danach bleibt der wichtigste dauerhaft sichtbar (Regen vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Ist nichts aktiv, bleibt das Feld leer. Jeder Hinweis lässt sich in der WebUI einzeln abschalten. Die Kachel ersetzt die frühere Regenwarnung (Vollbild-Screen), die mit Version 1.6.0 entfallen ist.
+**Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Regen, Sturm, Frost, UV); jedes Antippen bestätigt den gezeigten und zeigt den nächsten. Danach bleibt der wichtigste dauerhaft sichtbar (Regen vor Sturm vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Ist nichts aktiv, bleibt das Feld leer. Jeder Hinweis lässt sich in der WebUI einzeln abschalten. Die Kachel ersetzt die frühere Regenwarnung (Vollbild-Screen), die mit Version 1.6.0 entfallen ist.
 
-**English:** A colored tile at the top left of the main screen shows up to three hints: **rain** (blue, "Regen in 25 Min." etc., at least 0.1 mm per 15 minutes within the next 3 hours, Open-Meteo, worldwide), **frost** (teal, "Frost ab 03:00, -2 °C", 0 °C or below within the next 12 hours) and **UV** (orange-brown, "UV hoch (7), Sonnenschutz", UV index 6 or higher now or within the next 3 hours).
+**English:** A colored tile at the top left of the main screen shows up to four hints: **rain** (blue, "Regen in 25 Min." etc., at least 0.1 mm per 15 minutes within the next 3 hours, Open-Meteo, worldwide), **storm** (violet, "Sturmboeen ab 17:00, 78 km/h", gusts of 62 km/h or more within the next 6 hours), **frost** (teal, "Frost ab 03:00, -2 °C", 0 °C or below within the next 12 hours) and **UV** (orange-brown, "UV hoch (7), Sonnenschutz", UV index 6 or higher now or within the next 3 hours).
 
-**Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV); each tap acknowledges the one shown and shows the next. After that the most important one stays visible (rain before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. If nothing is active the field stays empty. Each hint can be switched off individually in the WebUI. The tile replaces the former rain warning (full-screen), which was removed in version 1.6.0.
+**Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV); each tap acknowledges the one shown and shows the next. After that the most important one stays visible (rain before storm before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. If nothing is active the field stays empty. Each hint can be switched off individually in the WebUI. The tile replaces the former rain warning (full-screen), which was removed in version 1.6.0.
